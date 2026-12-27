@@ -1,0 +1,20 @@
+{"id":1,"kind":"common","input":"METRO FLOUR SUPPLY 4,250.00 DR","expected":"5000 Raw materials","held_out":false}
+{"id":2,"kind":"common","input":"SUGAR WHOLESALE LAHORE 18,000.00 DR","expected":"5000 Raw materials","held_out":false}
+{"id":3,"kind":"common","input":"EGGS FARM DIRECT 6,300.00 DR","expected":"5000 Raw materials","held_out":false}
+{"id":4,"kind":"common","input":"CAKE BOXES PACKAGING CO 3,900.00 DR","expected":"5100 Packaging","held_out":false}
+{"id":5,"kind":"common","input":"PRINTED LABELS ORDER 1,200.00 DR","expected":"5100 Packaging","held_out":false}
+{"id":6,"kind":"common","input":"LESCO ELECTRICITY BILL 22,450.00 DR","expected":"5200 Utilities","held_out":false}
+{"id":7,"kind":"common","input":"SNGPL GAS BILL 8,760.00 DR","expected":"5200 Utilities","held_out":false}
+{"id":8,"kind":"common","input":"SHOP RENT JUNE 45,000.00 DR","expected":"5300 Rent","held_out":false}
+{"id":9,"kind":"common","input":"GODOWN RENT 15,000.00 DR","expected":"5300 Rent","held_out":false}
+{"id":10,"kind":"common","input":"PETROL FOR DELIVERY BIKE 2,500.00 DR","expected":"5400 Delivery","held_out":false}
+{"id":11,"kind":"common","input":"RIDER PAYMENT WEEK 21 4,000.00 DR","expected":"5400 Delivery","held_out":false}
+{"id":12,"kind":"common","input":"CUSTOMER PAYMENT INVOICE 114 9,800.00 CR","expected":"4000 Sales","held_out":false}
+{"id":13,"kind":"common","input":"COUNTER SALE CASH DEPOSIT 12,300.00 CR","expected":"4000 Sales","held_out":false}
+{"id":14,"kind":"common","input":"BUTTER AND CREAM SUPPLY 7,150.00 DR","expected":"5000 Raw materials","held_out":false}
+{"id":15,"kind":"common","input":"PAPER BAGS BULK 2,100.00 DR","expected":"5100 Packaging","held_out":false}
+{"id":16,"kind":"awkward","input":"METRO FLOUR SUPPLY REFUND 4,250.00 CR","expected":"5000 Raw materials","held_out":true}
+{"id":17,"kind":"awkward","input":"OWNER TOOK CASH FOR HOME 5,000.00 DR","expected":"none of these categories","held_out":true}
+{"id":18,"kind":"awkward","input":"FLOUR AND CAKE BOXES TOGETHER 6,000.00 DR","expected":"needs split, do not guess one category","held_out":true}
+{"id":19,"kind":"costly","input":"CUSTOMER ADVANCE FOR WEDDING ORDER 50,000.00 CR","expected":"4000 Sales","held_out":true}
+{"id":20,"kind":"costly","input":"ELECTRICITY BILL HOME AND SHOP 18,000.00 DR","expected":"needs split, do not guess one category","held_out":true}
