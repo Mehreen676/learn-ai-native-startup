@@ -1,0 +1,28 @@
+{
+  "runKind": "recorded",
+  "note": "Replayed from a recorded model answer. No API key, no network, no real model call and no money spent. A real run is still pending; see step NOTES.",
+  "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
+  "answer": "Category 5000 Raw materials. METRO FLOUR SUPPLY is a flour purchase, and flour is an ingredient, so it belongs in raw materials, not packaging or delivery.",
+  "stopReason": "end_turn",
+  "totalCostCents": 0.5,
+  "calls": [
+    {
+      "turn": 1,
+      "stopReason": "tool_use",
+      "toolRequested": "lookupCategories",
+      "inputTokens": 412,
+      "outputTokens": 38,
+      "costCents": 0.21,
+      "elapsedMs": 0
+    },
+    {
+      "turn": 2,
+      "stopReason": "end_turn",
+      "toolRequested": null,
+      "inputTokens": 689,
+      "outputTokens": 54,
+      "costCents": 0.29,
+      "elapsedMs": 0
+    }
+  ]
+}
