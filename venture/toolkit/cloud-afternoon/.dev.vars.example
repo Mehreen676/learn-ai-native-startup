@@ -1,0 +1,2 @@
+# Copy to .dev.vars (git-ignored) and fill locally. Never commit .dev.vars.
+DATABASE_URL=postgresql://user:password@host/database?sslmode=require

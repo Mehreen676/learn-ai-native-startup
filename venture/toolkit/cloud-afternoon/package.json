@@ -1,0 +1,22 @@
+{
+  "name": "ledger-desk-cloud-afternoon",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "cf dev",
+    "deploy": "cf deploy",
+    "test": "node --env-file=.dev.vars --test wall.test.ts"
+  },
+  "dependencies": {
+    "@neon/config": "^1.20.0",
+    "@neon/env": "^2.2.1",
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "cf": "^1.4.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0"
+  }
+}
