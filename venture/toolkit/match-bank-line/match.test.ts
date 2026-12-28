@@ -75,4 +75,47 @@ describe("matchBankLine", () => {
   it("case 8: no transactions recorded yet: no-match, not an error", () => {
     expect(matchBankLine(line, [])).toEqual({ status: "no-match" });
   });
+
+  it("case 9: an unreadable date raises an error, on either side", () => {
+    for (const date of ["abc", "", "20/12/2026", "2026-11-31", "2026-13-01"]) {
+      expect(() => matchBankLine({ ...line, date }, [tx({})])).toThrow(/line L1.*date/);
+      expect(() => matchBankLine(line, [tx({ date })])).toThrow(/transaction T1.*date/);
+    }
+    expect(() => matchBankLine({ ...line, date: "abc" }, [])).toThrow(/line L1.*date/);
+  });
+
+  it("case 10: exactly three days apart, either direction: matched", () => {
+    for (const date of ["2026-12-17", "2026-12-23"]) {
+      expect(matchBankLine(line, [tx({ date })])).toEqual({
+        status: "matched",
+        transactionId: "T1",
+      });
+    }
+  });
+
+  it("case 11: transaction four days after the bank line: no-match", () => {
+    expect(matchBankLine(line, [tx({ date: "2026-12-24" })])).toEqual({
+      status: "no-match",
+    });
+  });
+
+  it("case 12: a reference on one side only does not block a match", () => {
+    const matched = { status: "matched", transactionId: "T1" };
+    expect(matchBankLine(line, [tx({ reference: undefined })])).toEqual(matched);
+    expect(matchBankLine({ ...line, reference: undefined }, [tx({})])).toEqual(matched);
+  });
+
+  it("case 13: one bank line is not matched to a larger combined entry", () => {
+    expect(matchBankLine(line, [tx({ amount: -8500 })])).toEqual({
+      status: "no-match",
+    });
+  });
+
+  it("case 14: reference case and outer spaces are ignored", () => {
+    const matched = { status: "matched", transactionId: "T1" };
+    expect(matchBankLine(line, [tx({ reference: "metro-104 " })])).toEqual(matched);
+    expect(matchBankLine({ ...line, reference: "  Metro-104" }, [tx({})])).toEqual(matched);
+    // A reference that is only spaces counts as no reference.
+    expect(matchBankLine(line, [tx({ reference: "   " })])).toEqual(matched);
+  });
 });
