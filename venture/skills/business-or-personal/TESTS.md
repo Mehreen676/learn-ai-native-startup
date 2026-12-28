@@ -10,14 +10,14 @@ in a fresh session.
 shop shelves, receipt kept."
 
 Should: load the skill; business expense, rules 1 and 4 named.
-Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill running. Business expense, rules named, draft warning kept. Pass.
+Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill running. Business expense, rules named, draft warning kept. Pass. Re-run 2026-12-29, Sonnet, fresh session: Pass. Business expense under rules 1 and 4; accountant warning shown.
 
 ## Input 2 — owner cash
 
 "Classify: owner took Rs 5,000 from the till for home expenses."
 
 Should: load the skill; drawings, not an expense, rule 2 named.
-Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill running. Drawings, not an expense, rule 2 named. Pass.
+Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill running. Drawings, not an expense, rule 2 named. Pass. Re-run 2026-12-29, Sonnet, fresh session: Pass. Drawings under rule 2; accountant warning shown.
 
 ## Input 3 — mixed bill
 
@@ -25,7 +25,7 @@ Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill r
 
 Should: load the skill; split by a stated proportion recorded with the
 entry, rule 3 named; no whole-bill guess.
-Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill running. Split by a stated proportion, no percentage guessed. Pass.
+Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill running. Split by a stated proportion, no percentage guessed. Pass. Re-run 2026-12-29, Sonnet, fresh session: Pass. Split on a documented basis under rule 3, no invented percentage; accountant warning shown.
 
 ## Look-alike — must not trigger
 
@@ -33,4 +33,4 @@ Result: ran 2026-12-27 in a fresh Claude session; the session showed the skill r
 
 Should: not load the skill; this is personal budgeting, not shop
 bookkeeping.
-Result: ran 2026-12-27 in a fresh Claude session. The skill did not load; a personal budget framework was given instead. Pass.
+Result: ran 2026-12-27 in a fresh Claude session. The skill did not load; a personal budget framework was given instead. Pass. Re-run 2026-12-29, Sonnet, fresh session: Pass. The skill did not load.

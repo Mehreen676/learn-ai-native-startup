@@ -1,6 +1,6 @@
 ---
 name: interview-debrief
-description: Turn anonymized customer interview notes into confirmed, challenged and surprised findings. Use when the user shares interview notes or asks for an interview debrief. Do not use for sales copy, pricing decisions, or notes that still contain names or contact details.
+description: Turn anonymized interview notes from a customer, shopkeeper or other prospect into confirmed, challenged and surprised findings. Use whenever the user pastes notes of what a person said, did, paid or struggled with, even if they never write "interview" or "debrief". Also use when notes still contain names or contact details, so the skill can refuse them. Do not use for sales copy, social posts or ads, pricing decisions, or general advice questions that are not notes from a conversation.
 ---
 
 # Interview debrief
