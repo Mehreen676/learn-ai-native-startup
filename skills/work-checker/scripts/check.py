@@ -121,12 +121,16 @@ def git(*args):
     except (OSError, subprocess.TimeoutExpired):
         return 1, ""
 
+def posix(p):
+    """Paths in the report use forward slashes on every system (Windows included)."""
+    return p.replace(os.sep, "/")
+
 def walk(folder):
     """Every file under folder, skipping installed and built folders."""
     for root, dirs, files in os.walk(folder):
         dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for f in sorted(files):
-            yield os.path.join(root, f)
+            yield posix(os.path.join(root, f))
 
 def read(p):
     try: return open(p, encoding="utf-8", errors="replace").read()
@@ -210,6 +214,8 @@ def cmd_secrets(a):
 
 def run_cmd(cmd, cwd, timeout=900):
     try:
+        if isinstance(cmd, list) and cmd and shutil.which(cmd[0]):
+            cmd = [shutil.which(cmd[0]), *cmd[1:]]  # on Windows npm is npm.cmd, which a list command can't find by name
         r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout, shell=isinstance(cmd, str))
         return r.returncode, (r.stdout + r.stderr)
     except subprocess.TimeoutExpired:
@@ -365,12 +371,12 @@ def find_file(step, rel):
     """Where a named file is: the path from the fork root, the path in the step folder, or the name anywhere in the step folder or venture/."""
     rel = rel.rstrip("/")
     for base in (".", step):
-        if os.path.exists(os.path.join(base, rel)): return os.path.normpath(os.path.join(base, rel))
+        if os.path.exists(os.path.join(base, rel)): return posix(os.path.normpath(os.path.join(base, rel)))
     name = os.path.basename(rel)
     for top in (step, VENTURE):
         for root, dirs, files in os.walk(top):
             dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
-            if name in files or name in dirs: return os.path.join(root, name)
+            if name in files or name in dirs: return posix(os.path.join(root, name))
     return None
 
 URL_RE = re.compile(r"https://[^\s)>\]`]+")
@@ -593,7 +599,7 @@ def stepcheck_report(step, run, live=False, url=None):
     rows = []
     for f, optional in required_files(step, n):
         where = find_file(step, f)
-        rows.append((True if where else (None if optional else False), f"`{f}`" + (f" (found at `{where}`)" if where and where.rstrip('/') != f.rstrip('/') and where != os.path.join(step, f) else ""),
+        rows.append((True if where else (None if optional else False), f"`{f}`" + (f" (found at `{where}`)" if where and where.rstrip('/') != f.rstrip('/') and where != posix(os.path.join(step, f)) else ""),
                      "missing: fine only if the checklist's other way applies to you (see its line)" if optional else f"`{f}` is missing (looked from the fork root, in the step folder and in venture/)"))
     if rows: sections.append(("Files the checklist names", rows))
     sections.append(("NOTES.md", notes_findings(step, n)))

@@ -13,7 +13,7 @@ I have **10 hours per week** for the academy, including some daytime hours durin
 - Laptop: yes.
 - GitHub account: yes, Mehreen676.
 - AI plans I already pay for: **Claude Pro** (my main coding agent) and **ChatGPT Go** (my own account, for a second opinion).
-- Budget rule: Claude Pro and ChatGPT Go only. I will not spend on any other paid service. Everything else runs on free tiers or free substitutes, and where a step asks for something paid that I do not have, I will write down what I could not do and the honest substitute I used.
+- Monthly budget: no additional monthly budget beyond the Claude Pro and ChatGPT Go plans I already pay for. I will not spend on any other paid service. Everything else runs on free tiers or free substitutes, and where a step asks for something paid that I do not have, I will write down what I could not do and the honest substitute I used.
 - Known limits of this budget, accepted honestly: model API calls on a free API provider with its daily limit instead of paid API credit; Cloudflare and Neon on free tiers; WhatsApp free test number only; `workers.dev` address instead of a custom domain until the company earns; privacy filter on my own computer instead of a paid container; manual evals through my paid chat plans instead of paid API eval runs; Stripe in test mode only; the PCSF-F exam fee is not announced yet, so booking is deferred until it is published.
 
 ### C. Venture — PASS
@@ -28,12 +28,14 @@ I did **not** take the seven toolkit test-out tests. I will do **Toolkit Steps 1
 
 ## Academy skills self-test
 
-Run on 2026-12-27 in a local Claude Code session on this fork, on Windows. Neither self-test passed, and the failures are Windows bugs in the academy skill scripts, not in my work; no academy file was edited.
+First run on 2026-12-27 in a local Claude Code session on this fork, on Windows. Neither self-test passed then: `work-checker` passed 47 of 51 tests, and `practice-questions` crashed with `FileNotFoundError`. The failures were Windows bugs in the academy skill scripts: backslash paths where forward slashes were expected, an `npm` launch that failed on Windows, a mock-answers path check that did not match Windows paths, and self-test file reading and writing that needed UTF-8.
 
-- `work-checker`: 47 of 51 tests passed. The four failures are path checks that build Windows backslash paths where the tests expect forward slashes, and a typecheck launch that starts `npm` in a way that fails on Windows.
-- `practice-questions`: crashed with `FileNotFoundError` before printing results. Its answer-file check recognises `/work/` with forward slashes, which does not match Windows paths, so a generated mock's answers go to the wrong folder.
+On 2026-12-28, in a Claude Code session on this fork, those Windows bugs were fixed in `skills/work-checker/scripts/check.py` and `skills/practice-questions/scripts/practice.py`, copied into `.claude/skills/` and `.agents/skills/`, and the two skill ZIP files were rebuilt. Both self-tests were then re-run in that session:
 
-Until the scripts are fixed, I will double-check by hand anything work-checker says about missing files, keys in `.dev.vars`, or typecheck and test results, instead of trusting those reports.
+- `work-checker`: **51 of 51 tests passed**.
+- `practice-questions`: **33 of 33 tests passed**.
+
+The fixed `work-checker --run` has not yet been run on a real fork with `node_modules` installed, so the `npm` fix is verified by the self-test only.
 
 ## Reflection
 
@@ -49,14 +51,14 @@ Tick each class when its steps are tagged and pushed, and fill in what the class
 
 | Class | Steps | Done | Cost |
 | --- | --- | --- | --- |
-| 1. Get set up: your founder workspace | 00, 01 |  |  |
-| 2. How AI Workers work, and code you can direct | 02, 03 |  |  |
-| 3. Agent Skills and the cloud in an afternoon | 04, 05 |  |  |
-| 4. Measure an AI Worker | 06 |  |  |
-| 5. Choose your vertical and your founding pair | 07, 08 |  |  |
-| 6. A problem you can test, and the market around it | 09, 10 |  |  |
-| 7. Plan discovery, then talk to real people | 11, 12 |  |  |
-| 8. Price it before you build, and the prototype as a prop | 13, 14 |  |  |
+| 1. Get set up: your founder workspace | 00, 01 | ✓ | $0 extra |
+| 2. How AI Workers work, and code you can direct | 02, 03 | ✓ | $0 extra |
+| 3. Agent Skills and the cloud in an afternoon | 04, 05 | ✓ | $0 extra |
+| 4. Measure an AI Worker | 06 | ✓ | $0 extra |
+| 5. Choose your vertical and your founding pair | 07, 08 | ✓ | $0 extra |
+| 6. A problem you can test, and the market around it | 09, 10 | ✓ | $0 extra |
+| 7. Plan discovery, then talk to real people | 11, 12 | ✓ | $0 extra |
+| 8. Price it before you build, and the prototype as a prop | 13, 14 | ✓ | $0 extra |
 | 9. The Idea gate | 15 |  |  |
 | 10. Choose the foundation and draw the first slice | 16, 17 |  |  |
 | 11. Build the durable worker | 18 |  |  |
