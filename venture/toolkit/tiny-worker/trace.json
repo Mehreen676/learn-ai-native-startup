@@ -1,28 +1,30 @@
 {
-  "runKind": "recorded",
-  "note": "Replayed from a recorded model answer. No API key, no network, no real model call and no money spent. A real run is still pending; see step NOTES.",
+  "runKind": "real",
+  "provider": "Groq free tier",
+  "model": "openai/gpt-oss-20b",
+  "note": "Real model call. Amount charged: $0 on the free tier. costCents is an estimate from published prices, kept so the five-cent cap has something real to check.",
   "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
-  "answer": "Category 5000 Raw materials. METRO FLOUR SUPPLY is a flour purchase, and flour is an ingredient, so it belongs in raw materials, not packaging or delivery.",
+  "answer": "**Category:** `5000 – Raw materials`  \n**Reason:** The expense is a purchase of flour, a primary ingredient used in baking, which falls squarely under raw materials.",
   "stopReason": "end_turn",
-  "totalCostCents": 0.5,
+  "totalCostCents": 0.014189999999999998,
   "calls": [
     {
       "turn": 1,
       "stopReason": "tool_use",
       "toolRequested": "lookupCategories",
-      "inputTokens": 412,
-      "outputTokens": 38,
-      "costCents": 0.21,
-      "elapsedMs": 0
+      "inputTokens": 188,
+      "outputTokens": 246,
+      "costCents": 0.00879,
+      "elapsedMs": 803
     },
     {
       "turn": 2,
       "stopReason": "end_turn",
       "toolRequested": null,
-      "inputTokens": 689,
-      "outputTokens": 54,
-      "costCents": 0.29,
-      "elapsedMs": 0
+      "inputTokens": 556,
+      "outputTokens": 41,
+      "costCents": 0.005399999999999999,
+      "elapsedMs": 386
     }
   ]
 }

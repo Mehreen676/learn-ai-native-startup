@@ -18,6 +18,8 @@ export interface ModelResponse {
 }
 
 export interface ModelClient {
+  // The most the next call could cost, known before it is made.
+  maxNextCostCents(messages: string[]): number;
   next(messages: string[]): Promise<ModelResponse>;
 }
 
@@ -57,8 +59,9 @@ export async function runWorker(
   let totalCostCents = 0;
 
   for (let turn = 1; turn <= limits.maxTurns; turn += 1) {
-    // Check the dollar cap before the call, not after the money is spent.
-    if (totalCostCents >= limits.maxCostCents) {
+    // Refuse any call whose worst case could take the run past the cap, so the
+    // money is never spent first and reported afterwards.
+    if (totalCostCents + client.maxNextCostCents(messages) > limits.maxCostCents) {
       return { answer: null, stopReason: "dollar_cap", totalCostCents, trace };
     }
 

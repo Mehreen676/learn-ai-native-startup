@@ -1,1 +1,1 @@
-{"compilerOptions":{"module":"NodeNext","moduleResolution":"NodeNext","noUncheckedIndexedAccess":true,"skipLibCheck":true,"strict":true,"target":"ES2024"},"include":["tiny-worker/src/**/*.ts","match-bank-line/**/*.ts"]}
+{"compilerOptions":{"allowImportingTsExtensions":true,"noEmit":true,"module":"NodeNext","moduleResolution":"NodeNext","noUncheckedIndexedAccess":true,"skipLibCheck":true,"strict":true,"target":"ES2024"},"include":["tiny-worker/src/**/*.ts","match-bank-line/**/*.ts"]}

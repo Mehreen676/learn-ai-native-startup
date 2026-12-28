@@ -1,1 +1,17 @@
-{"devDependencies":{"typescript":"^5.8.3","vitest":"^3.2.4"},"name":"ledger-desk-toolkit","private":true,"scripts":{"run:tiny-worker:recorded":"node tiny-worker/src/run-recorded.ts","test:match-bank-line":"vitest run match-bank-line/match.test.ts","test:tiny-worker":"vitest run tiny-worker/src/worker.test.ts"},"type":"module","version":"0.1.0"}
+{
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "name": "ledger-desk-toolkit",
+  "private": true,
+  "scripts": {
+    "run:tiny-worker:recorded": "node tiny-worker/src/run-recorded.ts",
+    "test:match-bank-line": "vitest run match-bank-line/match.test.ts",
+    "test:tiny-worker": "vitest run tiny-worker/src",
+    "run:tiny-worker:real": "node --env-file=tiny-worker/.env tiny-worker/src/run-groq.ts"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

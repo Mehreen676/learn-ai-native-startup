@@ -1,0 +1,28 @@
+{
+  "runKind": "recorded",
+  "note": "Replayed from a recorded model answer. No API key, no network, no real model call and no money spent. The real run's trace is in trace.json.",
+  "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
+  "answer": "**Category:** `5000 – Raw materials`  \n**Reason:** The line is a purchase of flour, a core raw ingredient for the bakery’s products.",
+  "stopReason": "end_turn",
+  "totalCostCents": 0.0110775,
+  "calls": [
+    {
+      "turn": 1,
+      "stopReason": "tool_use",
+      "toolRequested": "lookupCategories",
+      "inputTokens": 188,
+      "outputTokens": 167,
+      "costCents": 0.00642,
+      "elapsedMs": 0
+    },
+    {
+      "turn": 2,
+      "stopReason": "end_turn",
+      "toolRequested": null,
+      "inputTokens": 477,
+      "outputTokens": 36,
+      "costCents": 0.0046575,
+      "elapsedMs": 0
+    }
+  ]
+}
