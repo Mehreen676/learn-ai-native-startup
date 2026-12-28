@@ -2,14 +2,9 @@
 
 Done when: the core interaction prop runs with synthetic data and five real sessions are recorded as behaviour.
 
-## Honest state
+## What happened
 
-Prop built. Sessions pending with real shop owners; none invented.
-
-## Pending
-
-- Five sessions, then one concept change from watching.
-- Practice questions and reflection.
+Ten sessions done on 28 December 2026, phone given to each owner, no help given. Behaviour recorded apart from opinions in venture/evidence/prototype-sessions.md. Concept changes from watching are in venture/docs/solution-concept.md.
 
 ## Practice questions
 

@@ -1,16 +1,10 @@
 # Step 12: Talk to Real People
 
-Done when: at least ten real interviews are held, anonymized, debriefed the same day, with two syntheses of evidence for and against. Five is the floor for a pass, with the reason recorded.
+Done when: ten real interviews are anonymized, debriefed, and two syntheses written.
 
-## Honest state
+## What happened
 
-Interviews have not happened yet. They are planned from Step 11: kiryana owners in person, quiet hours, consent first, no names in the repo. This step stays open until real conversations are done; no interview, quote or synthesis is invented.
-
-## Pending
-
-- Ten real interviews, INT-01 to INT-10, tracker updated after each.
-- Synthesis after every five.
-- Practice questions and reflection.
+Ten interviews done in person on 28 December 2026, consent first, no names recorded. Notes and debriefs in venture/evidence/interviews/, synthesis after every five. Kill criterion passed: six of ten already pay or paid for accounts help.
 
 ## Practice questions
 

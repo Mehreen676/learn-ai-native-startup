@@ -1,0 +1,6 @@
+# Synthesis 1, interviews INT-01 to INT-05, 28 December 2026
+
+Assumption 1, trust: evidence against is strong in INT-01 (family only, fear profit becomes known), INT-03 (data leak to a rival shop), INT-04 (refusal, khata is honour). Evidence for: INT-05 welcomes a neutral outsider to end brothers' quarrel; INT-02 says trust is less the issue than price. Trust is not one thing: secrecy from rivals and family honour block it, neutrality between partners invites it.
+Assumption 2, willingness to pay: INT-01 paid Rs 5,000 once for help and was disappointed. INT-03 paid Rs 1,000 a month for an app and left over daily entry effort. INT-02 and INT-05 ask price first. INT-04 would not give accounts at any price named. Kill criterion check: three of five name a real cost or price already paid or asked, so the problem survives the first five.
+Assumption 3, daily data without extra work: entries are left behind (INT-01 two left out, INT-03 still in phone notes), written twice (INT-05 two slips), or only as totals (INT-02). Daily entry effort killed the app in INT-03. Entry must be easier than a slip, or collected weekly.
+Patterns: udhaar forgotten or disputed in four of five; cash differences in all five; profit unknown changed or blocked a decision in four of five; accounts time 20 minutes to one hour daily plus hours at month end.
