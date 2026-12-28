@@ -21,11 +21,11 @@ Done when: my fork is cloned, the `venture/` skeleton exists with `CLAUDE.md`, a
 Checked on 2026-12-27 in a local Claude Code session on this folder. The session runs in auto mode, so many edits and commands can run without asking; the written rule in `venture/CLAUDE.md` alone did not technically block anything. So permission rules were added in `.claude/settings.local.json`, which is git-ignored and stays on this PC:
 
 - `git commit` and `git push` are refused for Claude Code in this repo. Tested with dry runs in Bash and PowerShell; all four were refused, and nothing was committed or pushed. I commit, tag and push myself in GitHub Desktop. `git tag` is not blocked by a rule; tagging is mine under the written rule.
-- Deploy commands ask first. Tested: `npx cf deploy --help` stopped for my approval and I declined it, so it did not run. The PowerShell deploy form and the ask rules for `wrangler`, `npm run deploy` and rollbacks are saved but untested.
-- Setting secrets is blocked. Tested: the secrets update and put commands were refused in both Bash and PowerShell. Nothing was deployed and no secret was set. The block rules for bulk secrets and commands typed without `npx` are saved but untested.
-- Not added yet: ask rules for deletes and remote database changes, which the academy's set-up prompt also includes. I will add those before creating my first Cloudflare database.
+- Deploy and rollback commands ask first. Tested on 2026-12-27 and 2026-12-28 with `--help` forms or an empty scratchpad folder: `npx cf deploy`, `npx wrangler deploy`, `npm run deploy`, `npx wrangler rollback` and `npx cf rollback` stopped for my approval in Bash and PowerShell forms, and I declined each one, so nothing was deployed or rolled back.
+- Setting secrets is blocked. Tested: the secret update and put commands were refused in Bash and PowerShell, including the bulk-secret form and a secret command typed without `npx`. No secret was set.
+- Delete and remote database commands ask first. Added and tested on 2026-12-28 with `--help` forms: `npx wrangler delete` and `npx cf d1 migrations apply` stopped for my approval in Bash and PowerShell, and I declined each one, so nothing was deleted and no remote database was changed. The settings file stayed git-ignored and uncommitted.
 
-The rules match the usual ways of typing these commands; they are not a lock, so I still read each command before approving it.
+Known gap: these rules cover the Cloudflare `cf` and `wrangler` forms above. They do not cover Neon access through `psql`, `neonctl` or a migration script, so I must read those commands myself before running them. The rules match the usual ways of typing these commands; they are not a lock, so I still read each command before approving it.
 
 ## Co-founder interview
 
