@@ -12,10 +12,10 @@ Ten anonymized interviews, one shop each: six kiryana owners, and one each of ta
 
 | Finding | All ten | Kiryana only (six) | Note |
 | --- | --- | --- | --- |
-| Udhaar or a customer balance forgotten, disputed or unpaid | recorded as lost in 9 of 10 by the syntheses | every one has an incident | Money is clearly gone in five cases (INT-05, 07, 08, 09, 10); others were recovered, disputed or not stated. Some losses are non-payment, which better books may not prevent. |
+| Udhaar or a customer balance forgotten, disputed or unpaid | 10 of 10 | 6 of 6 | Money is stated as gone in five (INT-05, 07, 08, 09, 10), only one of them kiryana (INT-05). Others were recovered (INT-02, 06), disputed (INT-01, 04) or not stated (INT-03). Some losses are non-payment, which better books may not prevent. |
 | Cash differences | 9 of 10 | 6 of 6 | Some were later explained. |
 | Unknown profit harmed or blocked a decision | 8 of 10 | 5 of 6 | |
-| Paid for accounts help, now or before | **5 of 10** | 3 of 6 | INT-01, 03, 06, 07, 08. `synthesis-2.md` and `idea-gate.md` say 6 of 10; the files show five (the cousin in INT-05 was paid nothing). What was bought differs: a one-off helper, an app, a daily munshi, an Eid helper, a tax accountant. |
+| Paid for accounts help, now or before | **5 of 10** | 3 of 6 | INT-01, 03, 06, 07, 08. `synthesis-2.md` was corrected from 6 to 5 on 30 December 2026; `idea-gate.md` still says 6 (the cousin in INT-05 was paid nothing). What was bought differs: a one-off helper, an app, a daily munshi, an Eid helper, a tax accountant. |
 
 **Kill criterion** (fewer than 3 of 5 owners name a real cost or a price they would pay): **passed** on the first five, as recorded in `synthesis-1.md`. It shows the pain costs money. It does not show that anyone will pay us.
 
@@ -55,4 +55,4 @@ Claude put five objections one at a time; the full text and my exact answers are
 | Only six of ten interviews were kiryana, on one day | Not enough: more kiryana owners will be asked, and one shop watched for a week in the pilot. |
 | The old test was too easy to pass | New test: 10 kiryana owners, fewer than 3 paid pilots in 30 days means change the problem. |
 
-Still open: how many reminders count as success, and that money is clearly gone in five of the ten interviews, not nine.
+Still open: how many reminders count as success, and that money is stated as gone in five of the ten interviews, one of them kiryana.

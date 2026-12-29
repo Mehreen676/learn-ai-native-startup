@@ -30,7 +30,9 @@ Claude put five objections to me one at a time. The objections are in simple wor
 
 ### 2. Nobody has agreed to pay you
 
-**Objection:** Six of ten pay or paid for some accounts help, but for different things, from Rs 200 a day to Rs 15,000 a month. No pilot is recorded as signed. Why would a shopkeeper pay you every month, and how will you find out?
+**Objection:** Five of ten pay or paid for some accounts help, but for different things, from Rs 200 a day to Rs 15,000 a month. No pilot is recorded as signed. Why would a shopkeeper pay you every month, and how will you find out?
+
+*Correction, 30 December 2026: the objection as first put to me said six of ten. The interview files show five (INT-01, 03, 06, 07, 08). My answer is unchanged.*
 
 **My answer:** Pehle ek dukaan ka mahina haath se band karke bechungi, qeemat dukaan walay se poochungi, product baad mein banega.
 
