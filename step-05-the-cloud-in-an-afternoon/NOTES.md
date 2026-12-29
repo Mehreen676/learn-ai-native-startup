@@ -19,11 +19,33 @@ Done when: a Worker with `/hello`, `/count/<company>` and `/rows` routes is depl
 
 ## Honest limits
 
-- The step asks to see each test fail with `FORCE ROW LEVEL SECURITY` removed. That was not done: `FORCE` affects only the table's owner, and the tests run as a restricted role. The owner-role run above is what I have instead.
+- On 2026-12-28 I had not shown each test failing first. That was done on 2026-12-29 on a local stand-in, not on Neon (see "Failing-first evidence").
 
 - The spend alert reports `no_current_period`, so I have not seen that it can fire on the Free plan. It covers Workers only, not Durable Objects.
 - While it was deployed the URL was public and `/rows` trusted a test header, so anyone with the URL could have read the made-up rows. I deleted the Worker and the Neon project myself on 2026-12-28; `CLEANUP.md` records each.
 - Budget stays Claude Pro and ChatGPT Go only; Cloudflare and Neon free tiers only.
+
+## Failing-first evidence (2026-12-29)
+
+Claude ran this after I approved downloading PGlite 0.6.4 (Postgres that runs inside Node). **It was not run on Neon**: that project was deleted on 2026-12-28. Nothing was deployed and no cloud resource was touched.
+
+How: `wall.test.ts`, `src/notes.ts` and `migration.sql` were copied to a temporary scratch folder. A small stand-in replaced Neon's client and applied one break at a time to the migration as it loaded it, with a fresh database for every connection. The real three files had the same SHA-256 before and after.
+
+| What was broken in the scratch copy | Pass / fail | Failing tests (1 to 5, in file order) |
+| --- | --- | --- |
+| Nothing (correct logic), run first and again last | 5 / 0 | none |
+| Company filter removed: `USING (true)` | 2 / 3 | 2, 3, 4 |
+| Write check removed: `WITH CHECK (true)` | 4 / 1 | 5 |
+| No company set sees every row | 4 / 1 | 4 |
+| Row-level security not enabled | 1 / 4 | 2, 3, 4, 5 |
+| Role given `BYPASSRLS` | 0 / 5 | 1, 2, 3, 4, 5 |
+| `FORCE` removed, role does not own the table (my setup) | 5 / 0 | none |
+| Role owns the table, `FORCE` on | 5 / 0 | none |
+| Role owns the table, `FORCE` removed (the step's check) | 1 / 4 | 2, 3, 4, 5 |
+
+What this shows: every one of the five tests can fail. `FORCE` matters only when the connecting role owns the table, which is why removing it changed nothing in my setup.
+
+What it does not show: that the deleted Neon database behaved the same way. The stand-in is also not Neon's driver or connection pooling, and these tests do not call the Worker's `/rows` route or its Durable Object. The scratch folder is temporary and not committed.
 
 ## Improve rounds
 
@@ -31,7 +53,7 @@ Review round 1, 2026-12-28. Grades are my own judgement, out of 10 for each crit
 
 - **Real evidence: 9.** `cloud.png` and the live route results in this file (line 17), and `CLEANUP.md` with each deletion dated.
 - **Builds what the step asks: 9.** The Worker, the Durable Object and Neon with row-level security forced were all deployed and called.
-- **Tested and measured: 8.** The wall (`wall.test.ts`, 5 tests) passed against the real database as the restricted role. The failing-first check was not shown, so this is not a 9.
+- **Tested and measured: 8.** The wall (`wall.test.ts`, 5 tests) passed against the real database as the restricted role. The failing-first check was not shown, so this is not a 9. (Graded 2026-12-28, before the failing-first run of 2026-12-29.)
 - **Honest reasoning: 9.** The limits are recorded plainly in "Honest limits", including the test I did not run and the spend alert's unknown Free-plan behaviour. The database decision is in `venture/docs/decision-log.md`, dated 2026-12-28, with me as who decided.
 - **Safety, isolation, privacy and spend: 9.** The billing alert was set before the first deploy; secrets stayed in git-ignored files and in the Worker's secret store. I deleted the Cloudflare Worker and the Neon project myself. Claude deleted the two local secret files and signed out of both CLIs after I approved it (see `CLEANUP.md`).
 - **NOTES.md: 8.** It has what I did, the limits, the practice record and the reflection.
