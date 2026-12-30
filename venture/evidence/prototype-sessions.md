@@ -40,3 +40,34 @@ Sale entry: done by all five; hesitations were Save below the fold (session 1), 
 Udhaar entry: done by all five; name typing slow with glasses (session 4), button doubt (session 2), shared-view question (session 5).
 Profit screen: longest attention in sessions 3 and 5; doubt when expenses not shown (session 2); lock wanted before opening (session 3); changed an Eid ordering decision in words (session 4) and a second-shop decision in words (session 5).
 Concept changes from watching: Save button always visible, Urdu labels with larger text, cash and online as separate lines, profit shown with expenses, lock before profit opens, shared view for two owners.
+
+# Prototype sessions 6 to 10, 28 December 2026
+
+Recorded 30 December 2026 from the founder's statement: these were real sessions with the same three tasks (write today's sale, write Ahmed's Rs 4,500 udhaar, see this month's profit).
+
+**Gap: no separate written notes were kept for each session.** What each owner did on each task, where they hesitated and which session led to which change are not recorded, and are not reconstructed here.
+
+Related remarks in the interview debriefs. They are **not session records** and do not say they happened while using the prop:
+
+- INT-07 (tailor): asked to screenshot the profit screen.
+- INT-08 (pharmacy): asked whether the profit report could be sent to the accountant.
+- INT-09 (dhaba): laughed at the profit figure because staff food and gas were not subtracted.
+- INT-10 (mobile repair): asked whether parts cost is subtracted separately before believing profit.
+- INT-06: none.
+
+## Concept changes from the sessions, as a group
+
+The founder reports these came out of sessions 6 to 10 together, not traced to any one session:
+
+- visible Save
+- Urdu labels and larger text
+- cash, online and card as separate lines
+- advance separate from sale
+- spoilage, staff-food and daily-expense lines
+- profit shown with expenses
+- lock before profit
+- shared partner view
+- customer number field
+- entry through slips, photos and WhatsApp messages
+
+Some of them (visible Save, Urdu labels and larger text, cash and online separate, profit with expenses, lock before profit, shared view) were also seen in the written sessions 1 to 5.
