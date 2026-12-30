@@ -1,4 +1,4 @@
-# Vertical decision (draft, finalized at the Idea gate in Step 15)
+# Vertical decision (final, Idea gate, 31 December 2026)
 
 ## 1. The body of work
 
@@ -30,3 +30,11 @@ Strongest objection: shopkeepers may not trust an outsider with their accounts, 
 ## 6. Entry route
 
 Native first. Buyers today run registers and WhatsApp, not software with APIs or marketplaces, so there is nothing to piggyback on. API maturity: none in use. Marketplace presence: none. Fragmentation: total, every shop its own register. AI applicability: high, entries arrive as messages and photos.
+
+## 7. Final decision at the Idea gate, 31 December 2026
+
+The vertical and beachhead stand: independent kiryana and general stores, sold as finished monthly closed books. Start as a service first: close one shop's month by hand and charge before any MVP. Sections 2 and 5 above show what was known when drafted; `idea-gate.md` has the current evidence. Section 5 speaks of a free pilot: the plan is now a paid one.
+
+Entry route checked against the interviews: **native first** stands. Kiryana owners described registers, slips, phone notes and WhatsApp, with one app tried and left (INT-03); the pharmacy (INT-08) also uses a computer, and is outside the beachhead.
+
+Unproven: no paid pilot yet; accountant approval pending.
