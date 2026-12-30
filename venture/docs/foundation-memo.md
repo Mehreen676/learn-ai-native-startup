@@ -60,6 +60,7 @@ The economy model did no worse here and costs about a third to a half less per q
 
 - Measured cost per job on the open stack is not lower than renting. **On today's estimates this is not yet met either way, so it must be measured before a pilot.**
 - Running the open stack takes more of my time than the margin it saves.
+- In any month with real shop work, if the open stack stops a job more than twice (a job does not finish by itself and needs my or Claude's help), I will rent Claude Managed Agents. I will log each stop with its date and cause. Months with no real shop work prove nothing either way.
 
 ## Still not done
 
