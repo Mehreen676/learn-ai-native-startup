@@ -1,12 +1,12 @@
 # Step 15: The Idea Gate
 
-**Defence 2 recording:** still to come (link goes here).
+**Defence 2 recording:** https://drive.google.com/file/d/1WEJcBMNBUBRIgU77VGlG1EJdHgREHQAA/view?usp=sharing
 
 Done when: four gates are marked with linked evidence and an honest decision is written.
 
 ## Decision
 
-Start as a service first, decided by the founder on 28 December 2026 after ten interviews and ten prototype sessions. Recorded on 31 December 2026 in `venture/docs/idea-gate.md`: close one shop's month by hand and charge before any MVP, with gate 1 passed and gates 2 to 4 partly passed. Still unproven: no paid pilot, accountant approval pending. The second AI review is recorded below; Defence 2 is pending.
+Start as a service first, decided by the founder on 28 December 2026 after ten interviews and ten prototype sessions. Recorded on 31 December 2026 in `venture/docs/idea-gate.md`: close one shop's month by hand and charge before any MVP, with gate 1 passed and gates 2 to 4 partly passed. Still unproven: no paid pilot, accountant approval pending. The second AI review is recorded below.
 
 ## Second-reviewer challenge, 31 December 2026
 
