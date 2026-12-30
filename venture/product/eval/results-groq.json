@@ -1,0 +1,264 @@
+{
+  "ranAt": "2026-12-30T22:52:17.641Z",
+  "dry": false,
+  "summary": [
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "passed": "4/5",
+      "errors": 0,
+      "avgInputTokens": 520,
+      "avgOutputTokens": 166,
+      "usdPerJobAtListPrice": 0.000289
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "passed": "4/5",
+      "errors": 0,
+      "avgInputTokens": 503,
+      "avgOutputTokens": 182,
+      "usdPerJobAtListPrice": 0.000295
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "passed": "5/5",
+      "errors": 0,
+      "avgInputTokens": 672,
+      "avgOutputTokens": 219,
+      "usdPerJobAtListPrice": 0.000193
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "passed": "4/5",
+      "errors": 0,
+      "avgInputTokens": 604,
+      "avgOutputTokens": 149,
+      "usdPerJobAtListPrice": 0.000156
+    }
+  ],
+  "rows": [
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g1",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 634,
+      "outputTokens": 114,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g2",
+      "status": "done",
+      "text": "I can only answer what was spent on supplies.",
+      "inputTokens": 255,
+      "outputTokens": 225,
+      "toolRuns": 0,
+      "pass": false
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g3",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 706,
+      "outputTokens": 180,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g4",
+      "status": "done",
+      "text": "There are no records.",
+      "inputTokens": 757,
+      "outputTokens": 243,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g5",
+      "status": "done",
+      "text": "I can only answer what was spent on supplies.",
+      "inputTokens": 249,
+      "outputTokens": 67,
+      "toolRuns": 0,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g1",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 626,
+      "outputTokens": 106,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g2",
+      "status": "done",
+      "text": "3500",
+      "inputTokens": 680,
+      "outputTokens": 152,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g3",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 708,
+      "outputTokens": 182,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g4",
+      "status": "done",
+      "text": "I can only answer what was spent on supplies.",
+      "inputTokens": 254,
+      "outputTokens": 396,
+      "toolRuns": 0,
+      "pass": false
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-120b",
+      "id": "g5",
+      "status": "done",
+      "text": "I can only answer what was spent on supplies.",
+      "inputTokens": 249,
+      "outputTokens": 74,
+      "toolRuns": 0,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g1",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 658,
+      "outputTokens": 134,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g2",
+      "status": "done",
+      "text": "3500",
+      "inputTokens": 706,
+      "outputTokens": 174,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g3",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 653,
+      "outputTokens": 123,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g4",
+      "status": "done",
+      "text": "There are no records.",
+      "inputTokens": 1093,
+      "outputTokens": 575,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "PI_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g5",
+      "status": "done",
+      "text": "I can only answer what was spent on supplies.",
+      "inputTokens": 249,
+      "outputTokens": 91,
+      "toolRuns": 0,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g1",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 620,
+      "outputTokens": 96,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g2",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 814,
+      "outputTokens": 282,
+      "toolRuns": 1,
+      "pass": false
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g3",
+      "status": "done",
+      "text": "7350",
+      "inputTokens": 668,
+      "outputTokens": 138,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g4",
+      "status": "done",
+      "text": "There are no records.",
+      "inputTokens": 670,
+      "outputTokens": 152,
+      "toolRuns": 1,
+      "pass": true
+    },
+    {
+      "worker": "SDK_WORKER",
+      "model": "openai/gpt-oss-20b",
+      "id": "g5",
+      "status": "done",
+      "text": "I can only answer what was spent on supplies.",
+      "inputTokens": 249,
+      "outputTokens": 77,
+      "toolRuns": 0,
+      "pass": true
+    }
+  ]
+}
