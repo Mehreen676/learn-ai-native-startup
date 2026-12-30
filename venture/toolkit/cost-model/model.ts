@@ -11,7 +11,7 @@ export const prices = {
 export interface WorkKind {
   name: string;
   itemsPerJob: number; // guessed until interviews
-  tokensInPerItem: number; // measured in step 6 estimate
+  tokensInPerItem: number; // estimated in step 6, not measured
   tokensOutPerItem: number;
   model: "haiku" | "sonnet";
 }
