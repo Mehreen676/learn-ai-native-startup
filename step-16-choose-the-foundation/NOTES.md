@@ -32,7 +32,19 @@ A scripted model instead of a paid one; Groq's free tier and open models for the
 
 ## Review checklist (33.8)
 
-Not done yet. I have to check the code against it myself.
+Done on 1 January 2027. Claude asked one question at a time and pointed to the files; the answers are mine.
+
+| Item | Result | What I found |
+| --- | --- | --- |
+| 1. Every Pi call exists in the installed version | pass | Typecheck gave no error. It checks names and types, not behaviour |
+| 2. Every `replay: "safe"` tool changes nothing, or saves its key first | pass | `runTool` writes only the `toolRuns` test counter; running twice does not change the books |
+| 3. Nothing waits by looping, sleeping or holding a promise open | finding | The SDK worker's `runs` Map waits only in memory and is lost on restart, not fit for a product. The Pi worker's work is saved |
+| 4. Every signal is checked | not applicable | No signal or approval comes from outside in this slice |
+| 5. Nothing about a conversation lives at module scope | pass | Nothing outside the classes holds a question, answer or shop data |
+| 6. No secret is in a file | pass | The search found only the placeholder line in `.dev.vars.example`; no `.env` or `.dev.vars` is tracked by Git. Git history was not searched |
+| 7. Each post carries its release | not applicable | The slice only reads. Every posted entry will need it later |
+
+To fix before this becomes the product: the `hangNext` test hook sits in `src/base.ts`; remove it from product code.
 
 ## Improve rounds, foundation memo
 
